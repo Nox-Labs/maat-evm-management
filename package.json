@@ -1,0 +1,29 @@
+{
+  "name": "@maat-finance/management-v1",
+  "version": "0.1.0",
+  "description": "Management Layer for MAAT V1",
+  "files": [
+    "src/**/*",
+    "script/**/*"
+  ],
+  "scripts": {
+    "coverage": "forge coverage --nmco \"test/*|utils/*\"",
+    "prettier": "npx prettier . !docs/**/* !out/**/* !lib/**/* !deployments/**/* !broadcast/**/* --write",
+    "lint": "solhint -c src/.solhint.json src/**/*.sol && solhint -c test/.solhint.json test/**/*.sol",
+    "lint:fix": "solhint -c src/.solhint.json --fix --noPrompt src/**/*.sol && solhint -c test/.solhint.json --fix --noPrompt test/**/*.sol",
+    "lint:src": "solhint -c src/.solhint.json src/**/*.sol",
+    "lint:src:fix": "solhint -c src/.solhint.json --fix src/**/*.sol",
+    "lint:test": "solhint -c test/.solhint.json test/**/*.sol",
+    "lint:test:fix": "solhint -c test/.solhint.json --fix test/**/*.sol"
+  },
+  "dependencies": {
+    "@layerzerolabs/create3-factory": "^3.0.22",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts-upgradeable": "^5.1.0"
+  },
+  "devDependencies": {
+    "@0xcompose/sspec": "^1.0.8",
+    "husky": "^9.0.10",
+    "solhint": "^5.0.4"
+  }
+}

@@ -1,0 +1,21 @@
+# Compiler files
+cache/
+out/
+lcov.info
+broadcast
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# Dependencies
+dependencies/
+node_modules/
+
+# MacOS
+.DS_Store
+
+# Misc
+playground/
